@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "4C/0ghFczhM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Matheus\\source\\repos\\NetIAOllama\\NetIAOllama\\NetIAOllama.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.ai\\9.10.0\\microsoft.extensions.ai.9.10.0.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\9.10.0\\microsoft.extensions.ai.abstractions.9.10.0.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.10\\microsoft.extensions.caching.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.10\\microsoft.extensions.logging.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.10\\microsoft.extensions.primitives.9.0.10.nupkg.sha512",
+    "C:\\Users\\Matheus\\.nuget\\packages\\ollamasharp\\5.4.7\\ollamasharp.5.4.7.nupkg.sha512"
+  ],
+  "logs": []
+}
